@@ -1,87 +1,115 @@
-# Aplikasi Stok dan Tracking Bahan Ajar UT (Tugas Praktik 2 STSI4209)
+# 📦 Learning Material Inventory & Delivery Tracking System
 
-Proyek ini merupakan implementasi dari Tugas Praktik 2 STSI4209, yang berfokus pada penerapan konsep-konsep Javascript Framework Vue.js.
-
-> **Tujuan Utama:**
-> Mahasiswa mampu mengimplementasikan konsep sistem perorganisasian kode Javascript Framework Vue.js untuk membangun antarmuka dan alur interaktif dari aplikasi pemesanan bahan ajar SITTA untuk sistem kebutuhan proses pemesanan dan distribusi bahan ajar di UT.
-
-## 💻 Teknologi yang Digunakan
-
-* **Vue.js** (Framework utama)
-* HTML5
-* CSS3 (Opsional)
-* JavaScript
-
-## ✨ Fitur Utama
-
-Aplikasi ini terdiri dari dua halaman utama yang wajib dikembangkan:
-
-### 1. Halaman Stok Bahan Ajar
-
-Halaman ini menampilkan daftar stok bahan ajar untuk seluruh UT daerah.
-
-* **Menampilkan Daftar Stok** dengan kolom:
-    * Kode Mata Kuliah/Nama Mata Kuliah
-    * Kategori Mata Kuliah
-    * UT-Daerah
-    * Lokasi Rak
-    * Jumlah Stok
-    * Jumlah Stok Safety
-    * Status
-    * Catatan
-* **Fitur CRUD**:
-    * Terdapat fitur untuk **mengedit** stok data bahan ajar.
-    * Terdapat fitur untuk **menambahkan data** bahan ajar baru melalui formulir dengan validasi sederhana.
-* **Fitur Filter & Sort**:
-    * Filter data stok berdasarkan:
-        * 'UT-Daerah'
-        * 'Kategori Mata Kuliah'
-    * Filter khusus untuk **Re-Order**: Menampilkan data di mana `Jumlah Stok < Stok Safety` atau `Jumlah Stok = 0`.
-    * Sortir data berdasarkan: Judul, Stok, dan Harga.
-    * Terdapat tombol **Reset Filter**.
-* **Fitur Interaktif**:
-    * **Status Dinamis**:
-        * **Aman** (Hijau): Jika `Stok >= Safety Stok`.
-        * **Menipis** (Orange): Jika `Stok < Safety Stok`.
-        * **Kosong** (Merah): Jika `Stok = 0`.
-    * **Dependent Options**: Filter 'Kategori Mata Kuliah' hanya akan muncul setelah filter 'UT-Daerah' dipilih.
-
-### 2. Halaman Tracking Delivery Order (DO)
-
-Halaman ini berfungsi untuk melacak status pengiriman DO bahan ajar.
-
-* **Tambah Input DO Baru**: Terdapat fitur untuk menambahkan data *delivery order* baru dengan form yang berisi:
-    * **Nomor DO**: Dibuat otomatis (Contoh: `DO2025-001`, `DO2025-002`, dst.).
-    * **NIM**: Diisi manual.
-    * **Nama**: Diisi manual.
-    * **Ekspedisi**: Pilihan (JNE Regular / JNE Express).
-    * **Paket Bahan Ajar**: Pilihan menggunakan `<select>`.
-    * **Detail Paket**: Setelah paket dipilih, detail isi paket akan otomatis muncul di bawahnya.
-    * **Tanggal Kirim**: Bisa diisi manual atau mengambil waktu lokal.
-    * **Total Harga**: Diambil otomatis dari data paket yang dipilih.
-
-## 📂 Struktur Proyek
-
-Struktur proyek yang disarankan dalam pengerjaan tugas ini adalah sebagai berikut:
-/tugas2-vue-ut/
-│─ index.html
-│─ stok.html
-│─ tracking.html
-│─ css/
-│   └─ style.css
-│─ js/
-    ├─ stok-app.js
-    └─ tracking-app.js
-
-## ▶️ Cara Menjalankan
-
-Karena proyek ini tidak menggunakan *build tools* (seperti Vue CLI atau Vite), Anda dapat menjalankannya dengan sangat mudah:
-
-1.  *Clone* repositori ini:
-    ```bash
-    git clone [https://github.com/](https://github.com/)[NAMA_ANDA]/[NAMA_REPOSITORI_ANDA].git
-    ```
-2.  Buka folder proyek.
-3.  Buka file `index.html` langsung di browser Anda.
+A web application built with **Vue.js** to manage learning material inventory and track delivery orders. This project focuses on implementing interactive user interfaces, data management, and modular frontend development using Vue.js.
 
 ---
+
+## 📸 Preview
+
+> Screenshot coming soon.
+
+---
+
+## ✨ Features
+
+### 📚 Inventory Management
+
+* Display learning material inventory
+* Add and edit inventory data
+* Filter inventory by regional office (UT Region)
+* Filter by course category
+* Filter items that require re-order
+* Sort inventory by title, stock quantity, or price
+* Reset filters with a single click
+* Dynamic stock status indicators
+* Dependent category filtering based on selected region
+
+### 🚚 Delivery Order Tracking
+
+* Create new delivery orders
+* Generate delivery order numbers automatically
+* Display package details dynamically
+* Calculate total package price automatically
+* Select shipping service
+* Record shipment date
+
+---
+
+## 🛠 Tech Stack
+
+| Technology       | Purpose            |
+| ---------------- | ------------------ |
+| Vue.js           | Frontend Framework |
+| HTML5            | Page Structure     |
+| CSS3             | Styling            |
+| JavaScript (ES6) | Application Logic  |
+
+---
+
+## 📂 Project Structure
+
+```text
+learning-material-tracking/
+│
+├── index.html
+├── stok.html
+├── tracking.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── stok-app.js
+│   └── tracking-app.js
+│
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository.
+
+```bash
+git clone https://github.com/Plida05/<repository-name>.git
+```
+
+Open the project folder and launch `index.html` using your preferred web browser.
+
+No additional dependencies or build tools are required.
+
+---
+
+## 🧠 Application Overview
+
+The application consists of two main modules:
+
+### 📦 Inventory Module
+
+Allows users to manage learning material inventory through filtering, sorting, stock monitoring, and CRUD operations.
+
+### 🚚 Delivery Tracking Module
+
+Allows users to create and manage delivery orders with automatic numbering, package selection, and shipment information.
+
+---
+
+## 🎯 Learning Objectives
+
+This project was developed to practice:
+
+* Vue.js Fundamentals
+* Component-Based UI Development
+* CRUD Operations
+* Dynamic Filtering & Sorting
+* Reactive Data Binding
+* JavaScript ES6
+
+---
+
+## 👩‍💻 Author
+
+**Rr Nabila Fatharani Yuwvrida**
+
+Information Systems Student
