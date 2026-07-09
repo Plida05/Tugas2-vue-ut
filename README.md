@@ -6,7 +6,16 @@ A web application built with **Vue.js** to manage learning material inventory an
 
 ## 📸 Preview
 
-> Screenshot coming soon.
+### Home
+![Home](assets/Dashboard.png)
+
+### Halaman Stok Bahan Ajar
+![Result](assets/stok-bahan-ajar.png)
+![Result](assets/stok-bahan-ajar-1.png)
+
+### Tracking DO
+![Mobile](assets/D0.png)
+![Mobile](assets/D0-1.png)
 
 ---
 
