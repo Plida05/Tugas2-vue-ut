@@ -14,8 +14,8 @@ A web application built with **Vue.js** to manage learning material inventory an
 ![Result](Asset/stok-bahan-ajar-1.png)
 
 ### Tracking DO
-![Mobile](Asset/D0.png)
-![Mobile](Asset/D0-1.png)
+![Mobile](Asset/DO.png)
+![Mobile](Asset/DO-1.png)
 
 ---
 
